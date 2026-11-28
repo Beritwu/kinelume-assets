@@ -1,0 +1,10 @@
+kinelume-assets (映律外置视觉资产库) — Content-Addressed V2 & Open Vector Catalog
+Copyright 2026 kinelume Contributors.
+
+Repository structure, catalog builders, validation scripts, and kinelume-authored
+V2 packages (styles/, environments/, skills/) are licensed under the Apache
+License, Version 2.0 (see LICENSE).
+
+Curated open-license vector scene and style packages under packages/ retain their
+upstream permissive licenses (MIT, CC0-1.0, Apache-2.0, ISC) and exact commit
+provenance as recorded in each package envelope and catalog/INVENTORY-130.md.
