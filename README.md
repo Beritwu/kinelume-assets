@@ -1,11 +1,14 @@
 <div align="center">
-  <img src="./docs/assets/hero-banner.svg" alt="kinelume · 映律 — Motion, by design." width="100%" />
+  <a href="https://kinelume.dev/#packs">
+    <img src="./docs/assets/hero-banner.svg" alt="kinelume-assets · 映律开源视觉资产库 — Motion, by design." width="100%" />
+  </a>
 
-  <h1><code>kinelume-assets</code> · 映律外置视觉资产库</h1>
-  <p><strong>Content-Addressed V2 Style Packs, Blender 3D Stage Packs, Director Skills &amp; Multi-Layer Vector Scenes for <a href="https://github.com/Beritwu/kinelume"><code>kinelume</code></a></strong></p>
+  <h1><code>kinelume-assets</code> · 映律开源视觉资产库</h1>
+  <p><strong>Motion, by design. — Versioned, Content-Addressed V2 Style Packs, Blender 4.2 Environments, Director Skills &amp; Multi-Layer Vector Scenes for <a href="https://github.com/Beritwu/kinelume"><code>kinelume</code></a></strong></p>
   <p>
-    <a href="https://kinelume.dev"><strong>Official Website (<code>kinelume.dev</code>)</strong></a> ·
-    <a href="https://github.com/Beritwu/kinelume"><strong>Core Engine Repo (<code>kinelume</code>)</strong></a> ·
+    <a href="https://kinelume.dev/"><strong>Website (<code>kinelume.dev</code>)</strong></a> ·
+    <a href="https://kinelume.dev/#packs"><strong>Mother-Packs &amp; Ecosystem</strong></a> ·
+    <a href="https://github.com/Beritwu/kinelume"><strong>Core Engine (<code>kinelume</code>)</strong></a> ·
     <a href="./catalog/v2-index.json"><strong>V2 Catalog Index</strong></a> ·
     <a href="./catalog/INVENTORY-130.md"><strong>130-Package Audit</strong></a>
   </p>
@@ -13,12 +16,13 @@
 
 ---
 
-Curated, versioned, SHA-256 content-addressed **V2 Style Packs (`styles/`), Blender 4.2 3D Environments (`environments/`), Director Skills (`skills/`), Multi-Layer Animated Vector Scenes, and Motion Recipes** built for **[`kinelume` · 映律](https://github.com/Beritwu/kinelume)** (*Motion, by design.*).
+Curated, versioned, SHA-256 content-addressed **V2 Style Packs (`styles/`), Blender 4.2 3D Environments (`environments/`), Director Skills (`skills/`), Multi-Layer Animated Vector Scenes, and Motion Recipes** built for **[`kinelume` · 映律](https://github.com/Beritwu/kinelume)** (*Code the motion. Edit every frame.*).
 
-- **Architecture**: Frontier models distill reusable visual building blocks offline; fast/affordable models (or local deterministic `SelectorPort`) assemble & deliver frame-exact videos by pinning `id@version#sha256` from this catalog.
+- **Architecture**: Author reusable visual Mother-Packs and building blocks once; deterministic runtimes and fast models assemble frame-exact, **100% watermark-free** videos by pinning `id@version#sha256` from this catalog.
 - **V2 Catalog Index**: `https://raw.githubusercontent.com/Beritwu/kinelume-assets/main/catalog/v2-index.json` (**15** V2 seed packages across `styles`, `environments`, `skills`)
 - **Scene & Style Index**: `https://raw.githubusercontent.com/Beritwu/kinelume-assets/main/index.json` (**130** audited vector scenes & style packs)
-- **Security & Licensing**: Strictly permissive open-license sources (`Apache-2.0` / `MIT` / `CC0-1.0` / `ISC`), sanitized via `sanitizeSvgToVectorScene`, pinned to immutable upstream commits, and verified by `node scripts/test-v2-pipeline.mjs`.
+- **Security & Licensing**: Strictly permissive open-license sources (`Apache-2.0` / `MIT` / `CC0-1.0` / `ISC`), sanitized via `sanitizeSvgToVectorScene`, pinned to immutable upstream commits, and verified against `catalog/v2-index.json` metadata.
+- **Commercial Mother-Packs**: See [kinelume.dev/#packs](https://kinelume.dev/#packs) and [kinelume.dev/#pricing](https://kinelume.dev/#pricing) for Pro commercial Mother-Packs and creator pool details.
 
 ## Catalog
 
